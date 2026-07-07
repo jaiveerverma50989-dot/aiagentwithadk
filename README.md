@@ -1,1 +1,1 @@
-# StadiumVerse-AI
+# Stad-a
